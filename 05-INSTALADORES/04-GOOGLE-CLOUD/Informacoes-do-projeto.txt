@@ -1,0 +1,7 @@
+Projeto Google Cloud assistencia-tecnica-517417
+https://console.cloud.google.com/auth/clients?project=assistencia-tecnica-517417
+Cliente OAuth Assistência Técnica Android 5.1
+Pacote br.com.mundodaimpressora.osloja4
+Versão 5.1 (51)
+Alias osloja51
+SHA-1 B5:CF:9C:3A:5F:76:91:4C:94:C1:BF:F9:B2:A2:67:E5:FA:3D:F8:71

@@ -1,6 +1,0 @@
-if(process.env.MOBILE){
- await p.setViewportSize({width:390,height:844})
- await p.route('**/app.js?*',r=>r.fulfill({path:'assets/app.js',contentType:'text/javascript'}))
- await p.route('**/style.css?*',r=>r.fulfill({path:'assets/style.css',contentType:'text/css'}))
- await p.addInitScript(()=>{window.mobileApi=async(route,body)=>{const res=await fetch(route,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{});return res.json()}})
-}

@@ -1,6 +1,0 @@
-for(const eye of await eyes.all()){
- const box=await eye.boundingBox()
- assert.equal(box.width,44)
- assert.equal((await eye.locator('svg').boundingBox()).width,30)
- assert.ok(box.x+box.width<=p.viewportSize().width)
-}
