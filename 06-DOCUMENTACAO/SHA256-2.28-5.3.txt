@@ -1,0 +1,2 @@
+0ed9486082af05a5d21fce01847534861276478d4c0b16b0eeb147ae163bcc61  Assistencia-Tecnica-Windows-2.28.exe
+15bac8238745da35691f521eb73338f2105c76176fbb4a1c99c5026a8d4b5ab4  Assistencia-Tecnica-Android-5.3.apk
