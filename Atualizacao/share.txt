@@ -1,0 +1,15 @@
+ let sent
+ if(process.env.MOBILE){
+  await p.evaluate(()=>{window.Android={sharePdf:(data,name)=>{window.sent={data,name};return true}}})
+  await p.locator('[data-action="open-share-options"]').click()
+ }else await p.route('**/api/desktop/whatsapp-web',r=>{
+  const body=r.request().postDataJSON()
+  sent={name:body.pdfName,data:body.pdfBase64}
+  return r.fulfill({json:{dragReady:true}})
+ })
+ await p.locator('[data-action="share-whatsapp"]').click()
+ await p.waitForSelector('[data-action="share-whatsapp"]:enabled')
+ if(process.env.MOBILE)sent=await p.evaluate(()=>window.sent)
+ assert.equal(sent.name,file.suggestedFilename())
+ assert.equal(sent.data,bytes.toString('base64'))
+ console.log('Compartilhamento simulado OK')
