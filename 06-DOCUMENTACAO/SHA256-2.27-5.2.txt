@@ -1,0 +1,2 @@
+9ae11174a93557d666358f36916a5e2b7c72c5b4b812263bbb7d3586b738c9de  Assistencia-Tecnica-Windows-2.27.exe
+37b0f92a31fccc469cb215928f172a7524addcd4aab4313eda6afd4ad8d27b37  Assistencia-Tecnica-Android-5.2.apk
